@@ -8,7 +8,7 @@ import logging
 # --- SETTINGS ---
 MIN_MARKET_CAP = 50_000_000_000 
 
-st.set_page_config(page_title="Weighted Chicago Scanner", layout="wide")
+st.set_page_config(page_title="Pre Market Scanner", layout="wide")
 st.title("🏙️ PreMarket S&P 500  Scanner")
 st.write(f"Targeting: **>${MIN_MARKET_CAP/1e9:.0f}B Market Cap** |")
 
