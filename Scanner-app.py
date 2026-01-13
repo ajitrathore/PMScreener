@@ -67,7 +67,7 @@ if st.button('🚀 Start Weighted Scan'):
             on_high = float(today_df.between_time('00:00', '08:25')['High'].max())
             current_price = float(today_df['Close'].iloc[-1])
 
-            if current_price > prev_ib_high and current_price > on_high:
+            if current_price > prev_ib_high :
                 bullish_stocks.append({
                     "Ticker": ticker,
                     "Price": round(current_price, 2),
