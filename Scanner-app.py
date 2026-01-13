@@ -9,7 +9,7 @@ import logging
 MIN_MARKET_CAP = 50_000_000_000 
 
 st.set_page_config(page_title="Weighted Chicago Scanner", layout="wide")
-st.title("🏙️ Weighted S&P 500 Breakout Scanner")
+st.title("🏙️ PreMarket S&P 500  Scanner")
 st.write(f"Targeting: **>${MIN_MARKET_CAP/1e9:.0f}B Market Cap** |")
 
 warnings.filterwarnings("ignore")
